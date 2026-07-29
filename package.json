@@ -1,7 +1,7 @@
 {
   "name": "ai-chat",
   "version": "1.0.0",
-  "description": "AI对话流 - 后端Express + 豆包API",
+  "description": "AI 对话 — Node.js Express + 智谱AI GLM API + 原生 HTML 前端",
   "main": "server/index.js",
   "scripts": {
     "start": "node server/index.js"
